@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  position: relative;
+  height: 100%;
+  background: url("https://i.pinimg.com/originals/98/47/a8/9847a86e0c77967e25111c68835be572.gif")
+    no-repeat center center fixed;
+  background-size: cover;
+}
+
+body::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+h1 {
+  color: white;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
